@@ -29,11 +29,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 300,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium Server? https://discord.gg/VRMUnDkf95"
+        "I'm a Worker Of Waqar Hashmi",
+        "Please Don't Break Rules",
+        "Waqar Hashmi Is The Owner Of This Server"
       ]
     },
     "chat-log": true,
